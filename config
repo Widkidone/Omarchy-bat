@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0">
+<dict>
+    <key>name</key>
+    <string>CustomGreenRed</string>
+    <key>uuid</key>
+    <string>12345678-1234-5678-1234-567812345678</string>
+    <key>settings</key>
+    <array>
+        <dict>
+            <key>settings</key>
+            <dict>
+                <key>foreground</key>
+                <string>#FFFFFF</string> <!-- default text -->
+                <key>background</key>
+                <string>#000000</string>
+            </dict>
+        </dict>
+
+        <!-- Letters -->
+        <dict>
+            <key>name</key>
+            <string>Letters</string>
+            <key>scope</key>
+            <string>source</string>
+            <key>settings</key>
+            <dict>
+                <key>foreground</key>
+                <string>#00FF00</string> <!-- green -->
+            </dict>
+        </dict>
+
+        <!-- Numbers -->
+        <dict>
+            <key>name</key>
+            <string>Numbers</string>
+            <key>scope</key>
+            <string>constant.numeric</string>
+            <key>settings</key>
+            <dict>
+                <key>foreground</key>
+                <string>#FF0000</string> <!-- red -->
+            </dict>
+        </dict>
+    </array>
+</dict>
+</plist>
+
